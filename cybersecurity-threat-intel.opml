@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>Cybersecurity &amp; Threat Intel Feeds</title>
+    </head>
+    <body>
+        <outline text="News &amp; Alerts" title="News &amp; Alerts">
+            <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/" htmlUrl="https://www.bleepingcomputer.com/"/>
+            <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com/"/>
+            <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com/"/>
+            <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="https://www.darkreading.com/rss.xml" htmlUrl="https://www.darkreading.com/"/>
+            <outline type="rss" text="SecurityWeek" title="SecurityWeek" xmlUrl="https://feeds.feedburner.com/Securityweek" htmlUrl="https://www.securityweek.com/"/>
+            <outline type="rss" text="The Record by Recorded Future" title="The Record by Recorded Future" xmlUrl="https://therecord.media/feed" htmlUrl="https://therecord.media/"/>
+            <outline type="rss" text="CyberScoop" title="CyberScoop" xmlUrl="https://www.cyberscoop.com/feed/" htmlUrl="https://cyberscoop.com/"/>
+            <outline type="rss" text="The Register – Security" title="The Register – Security" xmlUrl="https://www.theregister.com/security/headlines.atom" htmlUrl="https://www.theregister.com/"/>
+            <outline type="rss" text="Security Affairs" title="Security Affairs" xmlUrl="https://securityaffairs.com/feed" htmlUrl="https://securityaffairs.com/"/>
+            <outline type="rss" text="Darknet.org.uk" title="Darknet.org.uk" xmlUrl="https://www.darknet.org.uk/feed/" htmlUrl="https://www.darknet.org.uk/"/>
+            <outline type="rss" text="CISA Cybersecurity Advisories" title="CISA Cybersecurity Advisories" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml" htmlUrl="https://www.cisa.gov/"/>
+            <outline type="rss" text="Novidades do CERT.br" title="Novidades do CERT.br" xmlUrl="https://www.cert.br/rss/certbr-rss.xml" htmlUrl="https://cert.br/"/>
+            <outline type="rss" text="CISO Advisor" title="CISO Advisor" xmlUrl="https://www.cisoadvisor.com.br/feed/" htmlUrl="https://www.cisoadvisor.com.br/"/>
+            <outline type="rss" text="SegInfo" title="SegInfo" xmlUrl="https://seginfo.com.br/feed/" htmlUrl="https://seginfo.com.br/"/>
+        </outline>
+
+        <outline text="Threat Intel &amp; DFIR" title="Threat Intel &amp; DFIR">
+            <outline type="rss" text="The DFIR Report" title="The DFIR Report" xmlUrl="https://thedfirreport.com/feed/" htmlUrl="https://thedfirreport.com/"/>
+            <outline type="rss" text="Unit 42 (Palo Alto Networks)" title="Unit 42 (Palo Alto Networks)" xmlUrl="https://unit42.paloaltonetworks.com/feed/" htmlUrl="https://unit42.paloaltonetworks.com/"/>
+            <outline type="rss" text="Mandiant Threat Intelligence" title="Mandiant Threat Intelligence" xmlUrl="https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/" htmlUrl="https://cloud.google.com/blog/topics/threat-intelligence"/>
+            <outline type="rss" text="SANS Internet Storm Center" title="SANS Internet Storm Center" xmlUrl="https://isc.sans.edu/rssfeed.xml" htmlUrl="https://isc.sans.edu/"/>
+            <outline type="rss" text="Google Project Zero" title="Google Project Zero" xmlUrl="https://googleprojectzero.blogspot.com/feeds/posts/default" htmlUrl="https://projectzero.google/"/>
+            <outline type="rss" text="Microsoft Security Blog" title="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/en-us/security/blog/feed/" htmlUrl="https://www.microsoft.com/en-us/security/blog/"/>
+            <outline type="rss" text="Trend Micro Research" title="Trend Micro Research" xmlUrl="https://www.trendmicro.com/en_us/research.rss" htmlUrl="https://www.trendmicro.com/en_us/research.html"/>
+            <outline type="rss" text="Huntress Blog" title="Huntress Blog" xmlUrl="https://www.huntress.com/blog/rss.xml" htmlUrl="https://www.huntress.com/blog"/>
+            <outline type="rss" text="Sophos News &amp; Threat Research" title="Sophos News &amp; Threat Research" xmlUrl="https://news.sophos.com/en-us/feed/" htmlUrl="https://news.sophos.com/en-us/"/>
+            <outline type="rss" text="Rapid7 Blog" title="Rapid7 Blog" xmlUrl="https://www.rapid7.com/blog/rss/" htmlUrl="https://www.rapid7.com/blog/"/>
+            <outline type="rss" text="SOC Prime" title="SOC Prime" xmlUrl="https://socprime.com/feed/" htmlUrl="https://socprime.com/"/>
+            <outline type="rss" text="Nextron Systems (Florian Roth)" title="Nextron Systems (Florian Roth)" xmlUrl="https://www.nextron-systems.com/feed/" htmlUrl="https://www.nextron-systems.com/"/>
+            <outline type="rss" text="Malware Analysis, News and Indicators" title="Malware Analysis, News and Indicators" xmlUrl="https://malware.news/posts.rss" htmlUrl="https://malware.news/"/>
+        </outline>
+
+        <outline text="Vulns &amp; Exploits" title="Vulns &amp; Exploits">
+            <outline type="rss" text="CISA - Known Exploited Vulnerabilities (KEV)" title="CISA - Known Exploited Vulnerabilities (KEV)" xmlUrl="https://advisories.feedly.com/cisa/exploitedCve/feed.json" htmlUrl="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"/>
+            <outline type="rss" text="Google - 0-Day IN THE WILD" title="Google - 0-Day IN THE WILD" xmlUrl="https://advisories.feedly.com/google/0day/feed.json" htmlUrl="https://docs.google.com/spreadsheets/d/1lkNJ0uQwbeC1ZTRrxdtuPLCIl7mlUreoKfSIgajnSyY/view#gid=0"/>
+            <outline type="rss" text="inTheWild.io Exploitations" title="inTheWild.io Exploitations" xmlUrl="https://advisories.feedly.com/inthewild/exploitations/feed.json" htmlUrl="https://inthewild.io/feed"/>
+            <outline type="rss" text="inTheWild.io Exploits" title="inTheWild.io Exploits" xmlUrl="https://advisories.feedly.com/inthewild/exploits/feed.json" htmlUrl="https://inthewild.io/feed"/>
+            <outline type="rss" text="Exploit Database" title="Exploit Database" xmlUrl="https://www.exploit-db.com/rss.xml" htmlUrl="https://www.exploit-db.com/"/>
+            <outline type="rss" text="ZDI Published Advisories" title="ZDI Published Advisories" xmlUrl="https://advisories.feedly.com/zdi/feed.json" htmlUrl="https://www.zerodayinitiative.com/advisories/published/"/>
+            <outline type="rss" text="Cisco Talos Disclosed Vulnerability Reports" title="Cisco Talos Disclosed Vulnerability Reports" xmlUrl="https://advisories.feedly.com/talos/disclosed/feed.json" htmlUrl="https://talosintelligence.com/vulnerability_reports#disclosed"/>
+            <outline type="rss" text="GitHub Advisory Database" title="GitHub Advisory Database" xmlUrl="https://advisories.feedly.com/github/advisories/feed.json" htmlUrl="https://github.com/advisories/"/>
+            <outline type="rss" text="CISA ICS Advisories" title="CISA ICS Advisories" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml" htmlUrl="https://www.cisa.gov/"/>
+        </outline>
+
+        <outline text="Vendor Advisories" title="Vendor Advisories">
+            <outline type="rss" text="Microsoft Security Advisories - MSRC" title="Microsoft Security Advisories - MSRC" xmlUrl="https://advisories.feedly.com/microsoft/feed.json" htmlUrl="https://msrc.microsoft.com/update-guide/"/>
+            <outline type="rss" text="Red Hat Security Updates" title="Red Hat Security Updates" xmlUrl="https://advisories.feedly.com/redhat/feed.json" htmlUrl="https://access.redhat.com/errata-search/#/"/>
+            <outline type="rss" text="Oracle Critical Patch Updates" title="Oracle Critical Patch Updates" xmlUrl="https://advisories.feedly.com/oracle/criticalpatchupdates/feed.json" htmlUrl="https://www.oracle.com/security-alerts/"/>
+            <outline type="rss" text="Elastic Stack Security Announcements" title="Elastic Stack Security Announcements" xmlUrl="https://discuss.elastic.co/c/announcements/security-announcements/31.rss" htmlUrl="https://discuss.elastic.co/c/announcements/security-announcements/31"/>
+            <outline type="rss" text="Splunk Security Announcements" title="Splunk Security Announcements" xmlUrl="https://advisories.feedly.com/splunk/feed.json" htmlUrl="https://advisory.splunk.com/feed.xml"/>
+            <outline type="rss" text="Fortinet PSIRT Advisories" title="Fortinet PSIRT Advisories" xmlUrl="https://filestore.fortinet.com/fortiguard/rss/ir.xml" htmlUrl="https://www.fortiguard.com/psirt"/>
+            <outline type="rss" text="Palo Alto Networks Security Advisories" title="Palo Alto Networks Security Advisories" xmlUrl="https://security.paloaltonetworks.com/rss.xml" htmlUrl="https://security.paloaltonetworks.com/"/>
+        </outline>
+    </body>
+</opml>
